@@ -2,15 +2,15 @@
   "schema": 1,
   "upstream": {
     "repository": "ffyfox/dsh-desktop-linux",
-    "tag": "v0.4.1alpha1",
-    "commit": "0f42856b1411b84d8b9c62d01c6f9a747a24a086",
-    "release_id": 502813658,
-    "published_at": "2026-12-29T18:14:50Z",
+    "tag": "v0.4.1alpha2",
+    "commit": "bc5ed5d49a74074c0a7093116d36da571a6c555d",
+    "release_id": 506401992,
+    "published_at": "2027-01-01T11:30:49Z",
     "header_license": "MIT"
   },
   "package": {
     "name": "deepseek-harness",
-    "version": "0.4.1~alpha.1",
+    "version": "0.4.1~alpha.2",
     "release": 2,
     "summary": "DeepSeek Harness desktop application",
     "license": "MIT AND BSD-2-Clause AND BSD-3-Clause AND Apache-2.0 AND ISC AND MPL-2.0 AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND GPL-2.0-or-later AND IJG AND OpenSSL AND Python-2.0 AND PSF-2.0 AND MIT-CMU AND 0BSD AND BlueOak-1.0.0 AND Unlicense AND CC0-1.0 AND OFL-1.1 AND Unicode-3.0 AND (MPL-1.1 OR GPL-2.0-only OR LGPL-2.0-only)",
@@ -48,24 +48,24 @@
   },
   "assets": {
     "x86_64": {
-      "id": 966679506,
-      "name": "deepseek-harness-0.4.1-alpha.1-linux-x86_64-unsigned.rpm",
-      "url": "https://github.com/ffyfox/dsh-desktop-linux/releases/download/v0.4.1alpha1/deepseek-harness-0.4.1-alpha.1-linux-x86_64-unsigned.rpm",
-      "size": 294151445,
-      "sha256": "2a140d779dc07ff3a75fa56aeb3afdeee0f16659066f31ecba5f69bc74287ee4",
+      "id": 983383669,
+      "name": "deepseek-harness-0.4.1-alpha.2-linux-x86_64-unsigned.rpm",
+      "url": "https://github.com/ffyfox/dsh-desktop-linux/releases/download/v0.4.1alpha2/deepseek-harness-0.4.1-alpha.2-linux-x86_64-unsigned.rpm",
+      "size": 294408749,
+      "sha256": "fa1547603f32e213ef774968236d6da4db27ca9c92f5c789ee96cad52da06d14",
       "rpm_release": "1"
     },
     "aarch64": {
-      "id": 966677715,
-      "name": "deepseek-harness-0.4.1-alpha.1-linux-aarch64-unsigned.rpm",
-      "url": "https://github.com/ffyfox/dsh-desktop-linux/releases/download/v0.4.1alpha1/deepseek-harness-0.4.1-alpha.1-linux-aarch64-unsigned.rpm",
-      "size": 272351101,
-      "sha256": "f1017c3ab955bf816e7e47c88f3233eca1353392b7b11a14fdb26d9550e0d195",
+      "id": 983381628,
+      "name": "deepseek-harness-0.4.1-alpha.2-linux-aarch64-unsigned.rpm",
+      "url": "https://github.com/ffyfox/dsh-desktop-linux/releases/download/v0.4.1alpha2/deepseek-harness-0.4.1-alpha.2-linux-aarch64-unsigned.rpm",
+      "size": 272567869,
+      "sha256": "35975fcbf0574e3cac02be5aed73605527c814680609707a635e755210e711df",
       "rpm_release": "1"
     }
   },
   "audit": {
-    "audited_at": "2026-12-30",
+    "audited_at": "2027-01-02",
     "license_sources": [
       "RPM header of both upstream assets (MIT)",
       "resources/app/package.json and 654 bundled package.json license fields",
@@ -75,7 +75,7 @@
       "Fedora chromium.spec license expression used as the vetted base for the Chromium bundle"
     ],
     "notes": [
-      "License and Requires were carried over from v0.4.0rc1; re-audit the license expression and runtime dependencies before merging this automated update.",
+      "License and Requires were carried over from v0.4.1alpha1; re-audit the license expression and runtime dependencies before merging this automated update.",
       "The package is an aggregate of many bundled works; the License field is the union of the audited components.",
       "The upstream RPM header only claims MIT, which is not sufficient for the bundled Chromium/Electron/runtime payload.",
       "Chromium's notice file also mentions Artistic and other one-off texts; the expression follows Fedora's chromium expression and the bundled package metadata."
